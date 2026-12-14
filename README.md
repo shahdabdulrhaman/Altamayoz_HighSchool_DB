@@ -32,6 +32,23 @@ Building on the same database, a second set of queries was added to practice mor
 - Updating records conditionally (`UPDATE ... WHERE`)
 - Managing MySQL safe update mode (`SQL_SAFE_UPDATES`)
 
+
+Part 3 – Relationships, Procedures, Views & Indexes
+
+Building on the same database, a third set of queries was added to practice database relationships and advanced SQL concepts:
+
+* Creating a many-to-many relationship between teachers and students (teacher_student)
+* Creating a one-to-many relationship between subjects and teachers using foreign keys
+* Creating a many-to-many relationship between students and subjects (student_subject)
+* Using CROSS JOIN to associate all students with all subjects
+* Creating a stored procedure (student_info) to display student names and subject names
+* Calling the stored procedure using CALL
+* Creating a view (teacher_info) to display teacher names, office numbers, and subject names
+* Displaying and dropping views (SELECT, DROP VIEW)
+* Creating an index on student names in ascending alphabetical order (CREATE INDEX)
+* Displaying and dropping indexes (SHOW INDEX, DROP INDEX)
+
+
 ##  Tools Used
 - MySQL Workbench
 
